@@ -1,0 +1,10 @@
+C:\Users\DELL\Desktop\مكتبة إلكترونية\مكتبة إلكترونية\bin\Debug\مكتبة إلكترونية.exe.config
+C:\Users\DELL\Desktop\مكتبة إلكترونية\مكتبة إلكترونية\bin\Debug\مكتبة إلكترونية.exe
+C:\Users\DELL\Desktop\مكتبة إلكترونية\مكتبة إلكترونية\bin\Debug\مكتبة إلكترونية.pdb
+C:\Users\DELL\Desktop\مكتبة إلكترونية\مكتبة إلكترونية\obj\Debug\مكتبة إلكترونية.csprojResolveAssemblyReference.cache
+C:\Users\DELL\Desktop\مكتبة إلكترونية\مكتبة إلكترونية\obj\Debug\مكتبة_إلكترونية.Form1.resources
+C:\Users\DELL\Desktop\مكتبة إلكترونية\مكتبة إلكترونية\obj\Debug\مكتبة_إلكترونية.Properties.Resources.resources
+C:\Users\DELL\Desktop\مكتبة إلكترونية\مكتبة إلكترونية\obj\Debug\مكتبة_إلكترونية.واجهة_البحث.resources
+C:\Users\DELL\Desktop\مكتبة إلكترونية\مكتبة إلكترونية\obj\Debug\مكتبة إلكترونية.csproj.GenerateResource.Cache
+C:\Users\DELL\Desktop\مكتبة إلكترونية\مكتبة إلكترونية\obj\Debug\مكتبة إلكترونية.exe
+C:\Users\DELL\Desktop\مكتبة إلكترونية\مكتبة إلكترونية\obj\Debug\مكتبة إلكترونية.pdb
